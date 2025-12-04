@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SANGAM | Senior Digital Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. SITE-WIDE PRE-LOADER OVERLAY (New) -->
+    <!-- This covers the entire screen and ensures the site is not scrollable until loaded. -->
+    <div id="site-loader">
+        <div class="loader-spinner"></div>
+        <p class="mt-4 text-xl font-medium" style="color: var(--text-primary);">SANGAM/MAGNAS Loading...</p>
+    </div>
+
+    <!-- 2. SECTION TRANSITION LOADER (New) -->
+    <!-- This briefly shows when a navigation link is clicked -->
+    <div id="section-loader">
+        <div class="loader-spinner" style="border-top: 5px solid var(--secondary-color);"></div>
+        <p>Loading Section Content...</p>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#home" class="logo">SANGAM<span>/MAGNAS</span>.</a>
+                
+                <ul class="nav-links">
+                    <!-- Added data-section attributes for JS use -->
+                    <li><a href="#home" class="nav-link active" data-section="home"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="#services" class="nav-link" data-section="services"><i class="fas fa-magic"></i> Services</a></li>
+                    <li><a href="#portfolio" class="nav-link" data-section="portfolio"><i class="fas fa-briefcase"></i> Work</a></li>
+                    <li><a href="#contact" class="nav-link" data-section="contact"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="experience-badge"><i class="fas fa-medal"></i> 10 Years of Excellence</span>
+                <h1>Crafting Digital Experiences & <br><span>Visual Identities</span></h1>
+                <p>I bridge the gap between functional web architecture and compelling graphic narratives. A decade of experience delivering pixel-perfect designs for global brands.</p>
+                <div class="hero-btns">
+                    <a href="#portfolio" class="btn btn-primary"><i class="fas fa-briefcase"></i> View My Work</a>
+                    <a href="#contact" class="btn btn-outline"><i class="fas fa-comment-dots"></i> Let's Talk</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-magic"></i> My Expertise</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                         <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                    </div>
+                    <h3>Website Design & Dev</h3>
+                    <p>Creating responsive, accessible, and high-performance websites. Specialized in UI/UX architecture, frontend development (HTML/CSS/JS), and modern CMS integration.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                         <div class="service-icon"><i class="fas fa-pen-nib"></i></div>
+                    </div>
+                    <h3>Graphic Design</h3>
+                    <p>Visual storytelling through brand identity, logo design, print collateral, and marketing materials. I ensure your brand looks consistent across all mediums.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                         <div class="service-icon"><i class="fas fa-layer-group"></i></div>
+                    </div>
+                    <h3>Brand Strategy</h3>
+                    <p>More than just a logo. I help define your visual language, color palettes, typography, and design systems to create a lasting impact on your audience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+        <div class="container stats-container">
+            <div class="stat-item">
+                <h3>10+</h3>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-item">
+                <h3>250+</h3>
+                <p>Projects Completed</p>
+            </div>
+            <div class="stat-item">
+                <h3>50+</h3>
+                <p>Happy Clients</p>
+            </div>
+            <div class="stat-item">
+                <h3>15</h3>
+                <p>Design Awards</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="portfolio-header">
+                <h2 class="section-title"><i class="fas fa-layer-group"></i> Selected Works</h2>
+                <div class="filter-btns">
+                    <button class="filter-btn active" data-filter="all"><i class="fas fa-th"></i> All Work</button>
+                    <button class="filter-btn" data-filter="web"><i class="fas fa-laptop-code"></i> Web Design</button>
+                    <button class="filter-btn" data-filter="graphic"><i class="fas fa-paint-brush"></i> Graphics</button>
+                </div>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Item 1: Web -->
+                <div class="portfolio-item web">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="E-Commerce Website">
+                    <div class="portfolio-overlay">
+                        <span class="project-tag">Web Design</span>
+                        <h3>Nexus E-Commerce <i class="fas fa-arrow-right" style="font-size: 0.8em; margin-left: 10px;"></i></h3>
+                        <p>UI/UX & Frontend</p>
+                    </div>
+                </div>
+
+                <!-- Item 2: Graphic -->
+                <div class="portfolio-item graphic">
+                    <img src="https://images.unsplash.com/photo-1626785774573-4b7993125c20?auto=format&fit=crop&w=800&q=80" alt="Brand Identity">
+                    <div class="portfolio-overlay">
+                        <span class="project-tag">Graphic Design</span>
+                        <h3>Apex Branding <i class="fas fa-arrow-right" style="font-size: 0.8em; margin-left: 10px;"></i></h3>
+                        <p>Logo & Stationary</p>
+                    </div>
+                </div>
+
+                <!-- Item 3: Web -->
+                <div class="portfolio-item web">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Dashboard UI">
+                    <div class="portfolio-overlay">
+                        <span class="project-tag">Web Design</span>
+                        <h3>FinTech Dashboard <i class="fas fa-arrow-right" style="font-size: 0.8em; margin-left: 10px;"></i></h3>
+                        <p>SaaS Application Design</p>
+                    </div>
+                </div>
+
+                <!-- Item 4: Graphic -->
+                <div class="portfolio-item graphic">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80" alt="Poster Design">
+                    <div class="portfolio-overlay">
+                        <span class="project-tag">Graphic Design</span>
+                        <h3>Music Festival <i class="fas fa-arrow-right" style="font-size: 0.8em; margin-left: 10px;"></i></h3>
+                        <p>Poster & Social Media</p>
+                    </div>
+                </div>
+
+                <!-- Item 5: Web -->
+                <div class="portfolio-item web">
+                    <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=800&q=80" alt="Landing Page">
+                    <div class="portfolio-overlay">
+                        <span class="project-tag">Web Design</span>
+                        <h3>Modern Architecture <i class="fas fa-arrow-right" style="font-size: 0.8em; margin-left: 10px;"></i></h3>
+                        <p>Landing Page</p>
+                    </div>
+                </div>
+
+                <!-- Item 6: Graphic -->
+                <div class="portfolio-item graphic">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80" alt="Packaging">
+                    <div class="portfolio-overlay">
+                        <span class="project-tag">Graphic Design</span>
+                        <h3>EcoJuice <i class="fas fa-arrow-right" style="font-size: 0.8em; margin-left: 10px;"></i></h3>
+                        <p>Packaging Design</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-envelope-open-text"></i> Get In Touch</h2>
+            
+            <div class="contact-details-grid">
+                <div class="contact-info">
+                    <p>Have a project in mind? Whether you need a complete website overhaul or a fresh brand identity, I'm here to help bring your vision to life.</p>
+                    
+                    <ul class="info-list">
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@magnas.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+977 (98) 012-34567</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Kathmandu, Nepal</span>
+                        </li>
+                    </ul>
+
+                    <div class="contact-socials">
+                        <p>Follow Me:</p>
+                        <div class="social-icons-row">
+                            <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="#" title="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="contact-map">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14130.98592398555!2d85.31853615!3d27.7001691!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb198a307baabf%3A0xb3e51c8a528fa40c!2sKathmandu%2C%20Nepal!5e0!3m2!1sen!2sin!4v1700685671199!5m2!1sen!2sin" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Office Location Map"
+                        ></iframe>
+                    </div>
+                </div>
+
+                <!-- UPDATED CONTACT FORM WITH GEMINI INTEGRATION -->
+                <form class="contact-form" onsubmit="event.preventDefault(); handleFormSubmit();">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <!-- Added ID for LLM function -->
+                        <textarea rows="8" id="projectDescription" placeholder="Tell me about your project" required></textarea>
+                    </div>
+                    <!-- LLM Feature Button -->
+                    <button type="button" class="btn btn-outline" onclick="generatePitchDraft(this)" id="pitchDraftBtn">
+                        <i class="fas fa-magic"></i> ✨ Generate Pitch Draft
+                    </button>
+                    <!-- Loading Indicator -->
+                    <div id="draftLoadingIndicator" style="display: none; color: var(--primary-color); font-weight: 600; text-align: center;">
+                        <i class="fas fa-spinner fa-spin"></i> Generating draft...
+                    </div>
+                    <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-dribbble"></i></a>
+                <a href="#"><i class="fab fa-behance"></i></a>
+            </div>
+            <p class="copyright">&copy; 2023 SANGAM/MAGNAS. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
